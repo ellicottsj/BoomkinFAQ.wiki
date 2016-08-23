@@ -7,3 +7,6 @@
 
 ##2. When should I take Shooting Stars?
 ###2 targets is the bare minimum; in other words, dont use it in single target fights.  The more targets that live =>15 seconds, the better.
+
+##3. Do we know when its worth to use an unempowered Lunar strike compared to an empowered Wrath?
+![From Cyous](https://cdn.discordapp.com/attachments/209001033475686400/215511614474944512/LSvsSW_03.PNG)
