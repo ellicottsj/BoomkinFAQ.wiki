@@ -16,3 +16,6 @@
 
 ##5 What spec should I level to 110 as?
 ### The general consensus is to level with whatever you feel comfortable with. With the change to how XP works you are able to dot up targets that have been pulled by other players and still receive XP for them.
+
+##6 Is Balance expected to perform well in Legion?
+### Yes.  Balance is looking very solid for Legion PVE. Our single target is more than decent and our cleave is amazing.
