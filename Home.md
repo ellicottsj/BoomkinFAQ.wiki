@@ -16,7 +16,7 @@ No Empowerment LS = 270% + ( 270% * 0.18 * 2) = 270% + 48.6% + 48.6% = 367.2%
 Cast Time = 2.083  
 = 176.3% DpET
 
-Empowered SW = 190% * 1.5 = 285%
+Empowered SW = 190% * 1.5 = 285%  
 Cast Time = 1.25  
 = 228% DpET  
 
