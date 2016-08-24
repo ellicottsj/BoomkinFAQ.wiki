@@ -10,3 +10,6 @@
 
 ##3. Do we know when its worth to use an unempowered Lunar strike compared to an empowered Wrath?
 ![From Cyous](https://cdn.discordapp.com/attachments/209001033475686400/215511614474944512/LSvsSW_03.PNG)
+
+##4. How should I level my artifact?
+###Our resident Boomkin Magician Cyous has a [really great guide](http://us.battle.net/wow/en/forum/topic/20745626938) he's put together for us that covers a lot.  You should expect to have about 21~ points to spend into your artifact before the first raid tier opens. 
