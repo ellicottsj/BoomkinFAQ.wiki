@@ -3,7 +3,7 @@
 #We have a lot of questions asked in the discord channel and we've decided to aggregate a lot of those questions here!
 
 ##1. At how many targets is it better to cast StarFall over StarSurge?
-###Currently, if there are three or more targets and there is no priority in the order in which things need to die, If targets =>3 StarFall.
+###If there are three or more targets and there is no priority in the order in which things need to die.
 
 ##2. Which T90 Talent should I take?
 ###Currently Shooting Stars, Astral Communion, and Blessing of the Ancients are very similar performers at 3 targets as of the Aug 23 hotfix. At more than 4 targets Shooting Stars pulls ahead.  Astral Communion tends to be better for burst generation while Shooting Stars and Blessing will be better for constant resource generation. 
