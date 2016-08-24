@@ -10,23 +10,23 @@
 
 ##3. Do we know when its worth to use an unempowered Lunar strike compared to an empowered Wrath?
 
-Where targets=3 (1 main, 2 adds) and Emp% = 50% (any number you have); 20% haste
+Where targets=3 (1 main, 2 adds) and Emp% = 50% (any number you have); 20% haste  
 
-No Empowerment LS = 270% + ( 270% * 0.18 * 2) = 270% + 48.6% + 48.6% = 367.2%
-Cast Time = 2.083
+No Empowerment LS = 270% + ( 270% * 0.18 * 2) = 270% + 48.6% + 48.6% = 367.2%  
+Cast Time = 2.083  
 = 176.3% DpET
 
 Empowered SW = 190% * 1.5 = 285%
-Cast Time = 1.25
-= 228% DpET
+Cast Time = 1.25  
+= 228% DpET  
 
-5 target, no emp LS = 270 + (270% * 0.18 * 5) = 513%
-Cast Time = 2.083
-= 246.3% DpET
+5 target, no emp LS = 270 + (270% * 0.18 * 5) = 513%  
+Cast Time = 2.083  
+= 246.3% DpET  
 
-4 target, no emp ls = 270 + (270% * 0.18 * 4) = 464.4
-Cast Time = 2.083
-= 223% DpET
+4 target, no emp ls = 270 + (270% * 0.18 * 4) = 464.4  
+Cast Time = 2.083  
+= 223% DpET  
 
 ##4. How should I level my artifact?
 ###Our resident Boomkin Magician Cyous has a [really great guide](http://us.battle.net/wow/en/forum/topic/20745626938) he's put together for us that covers a lot.  You should expect to have about 21~ points to spend into your artifact before the first raid tier opens. 
