@@ -11,6 +11,7 @@
 ##3. Do we know when its worth to use an unempowered Lunar strike compared to an empowered Wrath?
 
 Where targets=3 (1 main, 2 adds) and Emp% = 50% (any number you have); 20% haste
+
 No Empowerment LS = 270% + ( 270% * 0.18 * 2) = 270% + 48.6% + 48.6% = 367.2%
 Cast Time = 2.083
 = 176.3% DpET
