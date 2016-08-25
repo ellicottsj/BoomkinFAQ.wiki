@@ -42,3 +42,12 @@ Cast Time = 2.083
 
 ##8. For raiding should I take Guardian or Restor affinity?
 ### For 10% DR to beat 3% healing every 5 sec - You will need to take 30% of your max HP in damage every 5 sec (mitigating 10% of 30% -> 3% mitigated). When it comes to burst damage - 10% DR needs to beat Swiftmend, which heals for ~15% of our max HP. That requires you to take more than 150% of your max HP in damage. You're obviously never going to take that amount of damage in one hit if you execute the encounter properly, which means you would have to take a lot of damage over a longer period of time. While encounters like that certainly exists, they are rather rare. Wrought Chaos on Archi did ~50% of your HP per tick, over 12 seconds, but at that point you'd have to include atl east 2 ticks of Ysera's Gift, and you would heal for 15% + 2*3% = 21%, where as Guardian Aff would effectively only do 10% of 150% -> 15%. If you had chain on top of Wroughts it might be enough to push Guardian Affinity ahead, or if you were willing to sit in bear form for the 3 sec duration of Frenzied Regen. to heal it back up. At some point it just becomes a matter of whether you'd rather sacrifice 0 GCDs (Guardian Aff and never leave Boomkin form), 2 GCDs (Resto Aff + Swiftmend -> moomkin), or ~4 GCDs (Guardian Aff + Bear -> Take dmg -> Frenzied Regen. -> Wait -> Boomkin)  -Guiltyas
+
+##9 Empowered SW vs Empowered LS
+###LS cleaves for 48.6% SP. SW is 5/3 more AsP per LS, or 5/180 of a Starfall. Starfall does 360% sp so that'd be 10% SP. Starfall empowers 2 dots per target, or 8 ticks. a dot tick is 50% SP, 5/180850=11% SP. We can add another 11% on the primary target, and SW does 97.5% more SP to that aswell. 
+2 targets: LS: 49%, SW: 140%  
+3 targets: LS: 98% SW: 161%  
+4 targets: LS: 147% SW: 182%  
+5 targets: LS: 196% SW: 203%  
+6 targets: LS: 245% SW: 224%.  
+So with BotA, no SotF and 2 dots on all targets, 6 Targets for LS to beat SW. And that is BEFORE considering priority target damage. -Gebuz
