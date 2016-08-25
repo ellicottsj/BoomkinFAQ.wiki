@@ -2,7 +2,7 @@
 
 #We have a lot of questions asked in the discord channel and we've decided to aggregate a lot of those questions here!
 
-##1. At how many targets is it better to cast StarFall over StarSurge?
+##1. At how many targets is it better to cast Star Fall over Star Surge?
 ###When there are three or more targets and there is no priority in the order in which things need to die.
 
 ##2. Which T90 Talent should I take?
