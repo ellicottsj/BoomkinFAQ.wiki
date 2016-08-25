@@ -48,7 +48,7 @@ Cast Time = 2.083
 ###While encounters like that certainly exists, they are rather rare.  
 ###As an example; Wrought of Chaos on Archi did ~50% of your HP per tick over 12 seconds, but at that point you'd have to include at least 2 ticks of Ysera's Gift, and you would heal for 15% + 2*3% = 21%.  Whereas Guardian Aff would effectively only do 10% of 150% -> 15%.  
 ###If you had chain on top of Wroughts it might be enough to push Guardian Affinity ahead OR if you were willing to sit in bear form for the 3 sec duration of Frenzied Regen to heal it back up.  
-###At some point it just becomes a matter of whether you'd rather sacrifice 0 GCDs (Guardian Aff and never leave Boomkin form), 2 GCDs (Resto Aff + Swiftmend -> moomkin), or ~4 GCDs (Guardian Aff + Bear -> Take dmg -> Frenzied Regen. -> Wait -> Boomkin)  -Guiltyas
+###At some point it just becomes a matter of whether you'd rather sacrifice 0 GCDs (Guardian Aff and never leave Boomkin form), 2 GCDs (Resto Aff + Swiftmend -> moomkin), or ~4 GCDs (Guardian Aff + Bear -> Take dmg -> Frenzied Regen. -> Wait -> Boomkin)  -Gebuz
 
 ##9. NON Empowered SW vs NON Empowered LS
 ###LS cleaves for 48.6% SP.  
