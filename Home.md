@@ -57,3 +57,6 @@ So per extra target LS gains ~49% SP, and SW gains 13+7.8=~21% but starts at 97.
 4 targets: LS: 147% SW: 168%  
 5 targets: LS: 196% SW: 189%  
 So with BotA, no SotF and 2 dots on all targets, 5 Targets for LS to beat SW. And that is BEFORE considering priority target damage. -Gebuz
+
+##10.  What about x Trinket?
+###  We have a great sim available [Here](https://cdn.discordapp.com/attachments/218100902270074881/218478569892872192/Trinket_sim_3.png)
