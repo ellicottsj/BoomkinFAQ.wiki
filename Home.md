@@ -29,7 +29,7 @@ Cast Time = 2.083
 = 223% DpET  
 
 ##4. How should I level my artifact?
-###Our resident Boomkin Magician Cyous has a [really great guide](http://us.battle.net/wow/en/forum/topic/20745626938) he's put together for us that covers a lot.  You should expect to have about 21~ points to spend into your artifact before the first raid tier opens. ![Here is the AMR infographic](http://blog.askmrrobot.com/wp-content/uploads/2016/08/AP_Schedule_TallUpdate2.jpg-676x976.png)
+###Our resident Boomkin Magician Cyous has a [really great guide](http://us.battle.net/wow/en/forum/topic/20745626938) he's put together for us that covers a lot.  You should expect to have about 21~ points to spend into your artifact before the first raid tier opens. Here is the AMR Infographic ![infographic](http://blog.askmrrobot.com/wp-content/uploads/2016/08/AP_Schedule_TallUpdate2.jpg-676x976.png)
 
 ##5. What spec should I level to 110 as?
 ### The general consensus is to level with whatever you feel comfortable with. With the change to how XP works you are able to dot up targets that have been pulled by other players and still receive XP for them.
