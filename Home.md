@@ -36,3 +36,6 @@ Cast Time = 2.083
 
 ##6. Is Balance expected to perform well in Legion?
 ### Yes.  Balance is looking very solid for Legion PVE. Our single target is more than decent and our cleave is amazing.
+
+##7. Should I be using Fury of Elune single target?
+### No. use it when you can reliably hit 2 or more targets with it.
