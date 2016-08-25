@@ -48,8 +48,8 @@ Cast Time = 2.083
 
 So per extra target LS gains ~49% SP, and SW gains 13+7.8=~21% but starts at 97.5+7.8=~105%
 
-2 targets: LS: 49%, SW: 126%
-3 targets: LS: 98% SW: 147%
-4 targets: LS: 147% SW: 168%
-5 targets: LS: 196% SW: 189%
+2 targets: LS: 49%, SW: 126%  
+3 targets: LS: 98% SW: 147%  
+4 targets: LS: 147% SW: 168%  
+5 targets: LS: 196% SW: 189%  
 So with BotA, no SotF and 2 dots on all targets, 5 Targets for LS to beat SW. And that is BEFORE considering priority target damage. -Gebuz
