@@ -2,6 +2,8 @@
 
 #We have a lot of questions asked in the discord channel and we've decided to aggregate a lot of those questions here!
 
+##To start with - [Please go and read Cyous's guide if you haven't already.](http://us.battle.net/forums/en/wow/topic/20745626938)
+
 ##1. At how many targets is it better to cast Star Fall over Star Surge?
 ###When there are three or more targets and there is no priority in the order in which things need to die.
 
