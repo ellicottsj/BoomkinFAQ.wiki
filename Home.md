@@ -59,4 +59,6 @@ So per extra target LS gains ~49% SP, and SW gains 13+7.8=~21% but starts at 97.
 So with BotA, no SotF and 2 dots on all targets, 5 Targets for LS to beat SW. And that is BEFORE considering priority target damage. -Gebuz
 
 ##10.  What about x Trinket?
-###  We have some sims available.  As of this posting the most accurate version we have is ![This](https://cdn.discordapp.com/attachments/218100902270074881/218478569892872192/Trinket_sim_3.png)
+###![Here](https://cdn.discordapp.com/attachments/218100902270074881/218478569892872192/Trinket_sim_3.png)
+ some of the trinkets are inaccurate due to the procs being changed via. hotfixes and thus being hidden from datamining.
+The bottom few trinkets have yet to be implemented in SimC
