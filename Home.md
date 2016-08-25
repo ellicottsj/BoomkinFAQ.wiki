@@ -47,7 +47,7 @@ Cast Time = 2.083
 
 ###While encounters like that certainly exists, they are rather rare. -  As an example; Wrought of Chaos on Archi did ~50% of your HP per tick over 12 seconds, but at that point you'd have to include at least 2 ticks of Ysera's Gift, and you would heal for 15% + 2*3% = 21%.  Whereas Guardian Aff would effectively only do 10% of 150% -> 15%. If you had chain on top of Wroughts it might be enough to push Guardian Affinity ahead or if you were willing to sit in bear form for the 3 sec duration of Frenzied Regen to heal it back up. At some point it just becomes a matter of whether you'd rather sacrifice 0 GCDs (Guardian Aff and never leave Boomkin form), 2 GCDs (Resto Aff + Swiftmend -> moomkin), or ~4 GCDs (Guardian Aff + Bear -> Take dmg -> Frenzied Regen. -> Wait -> Boomkin)  -Guiltyas
 
-##9 NON Empowered SW vs NON Empowered LS
+##9. NON Empowered SW vs NON Empowered LS
 ###LS cleaves for 48.6% SP. SW is 5/3 more AsP per LS, or 5/180 of a Starfall. Starfall does 360% sp, let's assume 30% mastery so that'd be 13% SP. Starfall empowers 2 dots per target, or 8 ticks. a dot tick is 50% SP, let's assume 70% empowerment bonus. 5/18080.7*50=7.8% SP. We can add another 7.8% from the primary target, and SW does 97.5% more SP to that aswell.
 
 So per extra target LS gains ~49% SP, and SW gains 13+7.8=~21% but starts at 97.5+7.8=~105%
