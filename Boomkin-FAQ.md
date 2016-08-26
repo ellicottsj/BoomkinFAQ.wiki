@@ -83,7 +83,7 @@ That requires you to take more than 150% of your max HP in damage. You're obviou
     Let's assume 30% mastery so that would be 13% SP.  
     Starfall empowers 2 dots per target, or 8 ticks. a dot tick is 50% SP  
     Assuming 70% empowerment bonus -  5/18080.7*50=7.8% SP. 
-    We can add another 7.8% from the primary target, and SW does 97.5% more SP to that as well.
+    We add another 7.8% from the primary target, and SW does 97.5% more SP to that as well
 
 
 ###So per extra target LS gains ~49% SP, and SW gains 13+7.8=~21% but starts at 97.5+7.8=~105%
