@@ -9,10 +9,13 @@
 
 
 ##1. At how many targets is it better to cast Star Fall over Star Surge?
-###When there are three or more targets and there is no priority in the order in which things need to die.
+####When there are three or more targets and there is no priority in the order in which things need to die.  
 
 ##2. Which T90 Talent should I take?
-###Currently Shooting Stars, Astral Communion, and Blessing of the Ancients are very similar performers at 3 targets as of the Aug 23 hotfix. At more than 4 targets Shooting Stars pulls ahead.  Astral Communion tends to be better for burst generation while Shooting Stars and Blessing will be better for constant resource generation. 
+####Shooting Stars, Astral Communion, and Blessing of the Ancients are very similar performers at 3 targets as of the Aug 23 hotfix.
+####At more than 4 targets Shooting Stars pulls ahead.
+####Astral Communion tends to be better for burst generation while Shooting Stars and Blessing will be better for constant resource generation.
+####-Cyous
 
 ##3. Do we know when its worth to use an unempowered Lunar strike compared to an empowered Wrath?
 
@@ -33,6 +36,7 @@
     4 target, no emp ls = 270 + (270% * 0.18 * 4) = 464.4  
     Cast Time = 2.083  
     = 223% DpET  
+####-Cyous
 
 ##4. How should I level my artifact?
 ###Our resident Boomkin Magician Cyous has a [really great guide](http://us.battle.net/wow/en/forum/topic/20745626938) he's put together for us that covers a lot.  You should expect to have about 21~ points to spend into your artifact before the first raid tier opens. Here is the AMR Infographic  
@@ -42,15 +46,20 @@
 ### The general consensus is to level with whatever you feel comfortable with. With the change to how XP works you are able to dot up targets that have been pulled by other players and still receive XP for them.
 
 ##6. Is Balance expected to perform well in Legion?
-### Yes.  Balance is looking very solid for Legion PVE. Our single target is more than decent and our cleave is amazing.
+### Yes.  
+Balance is looking very solid for Legion PVE. Our single target is more than decent and our cleave is amazing.
 
 ##7. Should I be using Fury of Elune single target?
-### No. Use it when you can reliably hit 2 or more targets with it. -Gebuz
+###No.  
+Use it when you can reliably hit 2 or more targets with it.  
+####-Gebuz
 
 ##8. For raiding should I take Guardian or Restor affinity?
-### For 10% DR to beat 3% healing every 5 sec - You will need to take 30% of your max HP in damage every 5 sec (mitigating 10% of 30% -> 3% mitigated).  
+###For 10% DR to beat 3% healing every 5 sec.
+You will need to take 30% of your max HP in damage every 5 sec (mitigating 10% of 30% -> 3% mitigated).  
 
-###When it comes to burst damage - 10% DR needs to beat Swiftmend, which heals for ~15% of our max HP. That requires you to take more than 150% of your max HP in damage. You're obviously never going to take that amount of damage in one hit if you execute the encounter properly, which means you would have to take a lot of damage over a longer period of time.  
+###When it comes to burst damage - 10% DR needs to beat Swiftmend, which heals for ~15% of our max HP.
+That requires you to take more than 150% of your max HP in damage. You're obviously never going to take that amount of damage in one hit if you execute the encounter properly, which means you would have to take a lot of damage over a longer period of time.  
 
 ###While encounters like that certainly exists, they are rather rare.  
 ###As an example;
@@ -61,9 +70,10 @@
 ###If you had chain on top of Wroughts it might be enough to push Guardian Affinity ahead OR if you were willing to sit in bear form for the 3 sec duration of Frenzied Regen to heal it back up.  
 
 ###At some point it just becomes a matter of whether you'd rather sacrifice:  
-0 GCDs (Guardian Aff and never leave Boomkin form)  
-2 GCDs (Resto Aff + Swiftmend -> moomkin)  
-or ~4 GCDs (Guardian Aff + Bear -> Take dmg -> Frenzied Regen. -> Wait -> Boomkin)  -Gebuz
+    0 GCDs: Guardian Aff and never leave Boomkin form  
+    2 GCDs: Resto Aff + Swiftmend -> Boomkin  
+    ~4 GCDs: Guardian Aff + Bear -> Take dmg -> Frenzied Regen. -> 3 Second FR Hot -> Boomkin  
+####-Gebuz
 
 ##9. NON Empowered SW vs NON Empowered LS
     LS cleaves for 48.6% SP.  
@@ -72,16 +82,18 @@ or ~4 GCDs (Guardian Aff + Bear -> Take dmg -> Frenzied Regen. -> Wait -> Boomki
     Let's assume 30% mastery so that would be 13% SP.  
     Starfall empowers 2 dots per target, or 8 ticks. a dot tick is 50% SP  
     Assuming 70% empowerment bonus -  5/18080.7*50=7.8% SP. 
-     We can add another 7.8% from the primary target, and SW does 97.5% more SP to that as well.
+    We can add another 7.8% from the primary target, and SW does 97.5% more SP to that as well.  
 
-So per extra target LS gains ~49% SP, and SW gains 13+7.8=~21% but starts at 97.5+7.8=~105%
+
+###So per extra target LS gains ~49% SP, and SW gains 13+7.8=~21% but starts at 97.5+7.8=~105%
 
     2 targets: LS: 49%, SW: 126%  
     3 targets: LS: 98% SW: 147%  
     4 targets: LS: 147% SW: 168%  
     5 targets: LS: 196% SW: 189%  
 
-So with BotA, no SotF and 2 dots on all targets, 5 Targets for LS to beat SW. And that is BEFORE considering priority target damage. -Gebuz
+So with BotA, no SotF and 2 dots on all targets, 5 Targets for LS to beat SW. And that is BEFORE considering priority target damage. 
+####-Gebuz
 
 ##10.  What about x Trinket?
 ###![Here](https://cdn.discordapp.com/attachments/218100902270074881/218478569892872192/Trinket_sim_3.png)
