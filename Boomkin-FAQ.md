@@ -73,7 +73,7 @@ That requires you to take more than 150% of your max HP in damage. You're obviou
 ###At some point it just becomes a matter of whether you'd rather sacrifice:  
     0 GCDs: Guardian Aff (>30% max hp per 5 sec) or Resto Aff (<30% max hp per 5 sec)
     2 GCDs: Resto Aff + Swiftmend -> Boomkin  
-    ~4 GCDs: Guardian Aff + Bear -> Take dmg -> Frenzied Regen. -> 3 Second FR Hot -> Boomkin  
+    ~4 GCDs: Guardian Aff + Bear -> Take dmg -> Frenzied Regen. -> 3 Second FR Hot -> Boomkin
 ####-Gebuz
 
 ##9. NON Empowered SW vs NON Empowered LS
@@ -83,7 +83,7 @@ That requires you to take more than 150% of your max HP in damage. You're obviou
     Let's assume 30% mastery so that would be 13% SP.  
     Starfall empowers 2 dots per target, or 8 ticks. a dot tick is 50% SP  
     Assuming 70% empowerment bonus -  5/18080.7*50=7.8% SP. 
-    We can add another 7.8% from the primary target, and SW does 97.5% more SP to that as well.  
+    We can add another 7.8% from the primary target, and SW does 97.5% more SP to that as well.
 
 
 ###So per extra target LS gains ~49% SP, and SW gains 13+7.8=~21% but starts at 97.5+7.8=~105%
