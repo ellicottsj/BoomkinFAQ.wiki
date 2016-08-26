@@ -103,3 +103,7 @@ So with BotA, no SotF and 2 dots on all targets, 5 Targets for LS to beat SW. An
 Of course!
 
 `Pawn string	( Pawn: v1: "Balance Druid": Intellect=1, CritRating=0.9, HasteRating=1, MasteryRating=0.7, Versatility=0.8 )`
+
+##12. What relics should I use?
+###![Here](https://cdn.discordapp.com/attachments/121880895211831302/218763159559864320/unknown.png)
+You can add up the values as needed. Keep in mind that this is for single target. Multi target comparison coming soon.
