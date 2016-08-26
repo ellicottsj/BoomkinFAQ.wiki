@@ -8,7 +8,7 @@
 ##[Gebuz: Log Analysis Guide](https://docs.google.com/document/d/1p1I-0Hl_lB_XSI2LsiPUvsGk4JWFY7AX9n5BrOdGP6Y/edit#)
 
 
-##1. At how many targets is it better to cast Star Fall over Star Surge?
+##1. At how many targets is it better to cast Starfall over Starsurge?
 ####When there are three or more targets and there is no priority in the order in which things need to die.  
 
 ##2. Which T90 Talent should I take?
