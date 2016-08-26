@@ -16,23 +16,23 @@
 
 ##3. Do we know when its worth to use an unempowered Lunar strike compared to an empowered Wrath?
 
-###Where targets=3 (1 main, 2 adds) and Emp% = 50% (any number you have); 20% haste  
+    Where targets=3 (1 main, 2 adds) and Emp% = 50% (any number you have); 20% haste  
 
-No Empowerment LS = 270% + ( 270% * 0.18 * 2) = 270% + 48.6% + 48.6% = 367.2%  
-3Cast Time = 2.083  
-= 176.3% DpET
+    No Empowerment LS = 270% + ( 270% * 0.18 * 2) = 270% + 48.6% + 48.6% = 367.2%  
+    3Cast Time = 2.083  
+    = 176.3% DpET
 
-Empowered SW = 190% * 1.5 = 285%  
-Cast Time = 1.25  
-= 228% DpET  
+    Empowered SW = 190% * 1.5 = 285%  
+    Cast Time = 1.25  
+    = 228% DpET  
 
-5 target, no emp LS = 270 + (270% * 0.18 * 5) = 513%  
-Cast Time = 2.083  
-= 246.3% DpET  
+    5 target, no emp LS = 270 + (270% * 0.18 * 5) = 513%  
+    Cast Time = 2.083  
+    = 246.3% DpET  
 
-4 target, no emp ls = 270 + (270% * 0.18 * 4) = 464.4  
-Cast Time = 2.083  
-= 223% DpET  
+    4 target, no emp ls = 270 + (270% * 0.18 * 4) = 464.4  
+    Cast Time = 2.083  
+    = 223% DpET  
 
 ##4. How should I level my artifact?
 ###Our resident Boomkin Magician Cyous has a [really great guide](http://us.battle.net/wow/en/forum/topic/20745626938) he's put together for us that covers a lot.  You should expect to have about 21~ points to spend into your artifact before the first raid tier opens. Here is the AMR Infographic  
@@ -53,24 +53,34 @@ Cast Time = 2.083
 ###When it comes to burst damage - 10% DR needs to beat Swiftmend, which heals for ~15% of our max HP. That requires you to take more than 150% of your max HP in damage. You're obviously never going to take that amount of damage in one hit if you execute the encounter properly, which means you would have to take a lot of damage over a longer period of time.  
 
 ###While encounters like that certainly exists, they are rather rare.  
-###As an example; Wrought of Chaos on Archi did ~50% of your HP per tick over 12 seconds, but at that point you'd have to include at least 2 ticks of Ysera's Gift, and you would heal for 15% + 2*3% = 21%.  Whereas Guardian Aff would effectively only do 10% of 150% -> 15%.  
+###As an example;
+    Wrought of Chaos on Archi did ~50% of your HP per tick over 12 seconds
+    but at that point you'd have to include at least 2 ticks of Ysera's Gift and you would heal for 15% + 2*3% = 21%.
+    Whereas Guardian Aff would effectively only do 10% of 150% -> 15%.
+
 ###If you had chain on top of Wroughts it might be enough to push Guardian Affinity ahead OR if you were willing to sit in bear form for the 3 sec duration of Frenzied Regen to heal it back up.  
-###At some point it just becomes a matter of whether you'd rather sacrifice 0 GCDs (Guardian Aff and never leave Boomkin form), 2 GCDs (Resto Aff + Swiftmend -> moomkin), or ~4 GCDs (Guardian Aff + Bear -> Take dmg -> Frenzied Regen. -> Wait -> Boomkin)  -Gebuz
+
+###At some point it just becomes a matter of whether you'd rather sacrifice:  
+0 GCDs (Guardian Aff and never leave Boomkin form)  
+2 GCDs (Resto Aff + Swiftmend -> moomkin)  
+or ~4 GCDs (Guardian Aff + Bear -> Take dmg -> Frenzied Regen. -> Wait -> Boomkin)  -Gebuz
 
 ##9. NON Empowered SW vs NON Empowered LS
-###LS cleaves for 48.6% SP.  
-###SW is 5/3 more AsP per LS, or 5/180 of a Starfall.  
-###Starfall does 360% SP  
-###Let's assume 30% mastery so that would be 13% SP.  
-###Starfall empowers 2 dots per target, or 8 ticks. a dot tick is 50% SP  
-###Assuming 70% empowerment bonus -  5/18080.7*50=7.8% SP. We can add another 7.8% from the primary target, and SW does 97.5% more SP to that as well.
+    LS cleaves for 48.6% SP.  
+    SW is 5/3 more AsP per LS, or 5/180 of a Starfall.  
+    Starfall does 360% SP  
+    Let's assume 30% mastery so that would be 13% SP.  
+    Starfall empowers 2 dots per target, or 8 ticks. a dot tick is 50% SP  
+    Assuming 70% empowerment bonus -  5/18080.7*50=7.8% SP. 
+     We can add another 7.8% from the primary target, and SW does 97.5% more SP to that as well.
 
 So per extra target LS gains ~49% SP, and SW gains 13+7.8=~21% but starts at 97.5+7.8=~105%
 
-2 targets: LS: 49%, SW: 126%  
-3 targets: LS: 98% SW: 147%  
-4 targets: LS: 147% SW: 168%  
-5 targets: LS: 196% SW: 189%  
+    2 targets: LS: 49%, SW: 126%  
+    3 targets: LS: 98% SW: 147%  
+    4 targets: LS: 147% SW: 168%  
+    5 targets: LS: 196% SW: 189%  
+
 So with BotA, no SotF and 2 dots on all targets, 5 Targets for LS to beat SW. And that is BEFORE considering priority target damage. -Gebuz
 
 ##10.  What about x Trinket?
