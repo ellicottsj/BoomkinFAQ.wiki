@@ -1,6 +1,7 @@
 #Welcome to the BoomkinFAQ
 
 #We have a lot of questions asked in the discord channel and we've decided to aggregate a lot of those questions here.
+####If you see anything that needs to be corrected or you would like to add something please PM Zenp, Kaarun, or Gebuz.
 
 ##[Please go and read Cyous's guide if you haven't already.](http://us.battle.net/forums/en/wow/topic/20745626938)
 ##[Cyous: Astral Power Pro Bar](http://www.mmo-champion.com/threads/1985395-WA2-Astral-Power-Pro-Bar-(Cyous))
