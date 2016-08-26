@@ -98,3 +98,7 @@ So with BotA, no SotF and 2 dots on all targets, 5 Targets for LS to beat SW. An
 ##10.  What about x Trinket?
 ###![Here](https://cdn.discordapp.com/attachments/169225100002852864/218755999392071681/Trinket_sim_3.png)
 ### The bottom few trinkets have yet to be implemented in SimC. Keep in mind that this is single target sims, they might order completely different on multiple targets! The sim assumes all trinkets are ilvl 865 unless noted otherwise. Heirloom and Imp Generator are both 815 ilvl.
+
+##11. Do you have a Pawn import I can use?
+Of course!
+`Pawn string	( Pawn: v1: "Balance Druid": Intellect=1, CritRating=0.9, HasteRating=1, MasteryRating=0.7, Versatility=0.8 )`
