@@ -64,13 +64,14 @@ That requires you to take more than 150% of your max HP in damage. You're obviou
 ###While encounters like that certainly exists, they are rather rare.  
 ###As an example;
     Wrought of Chaos on Archi did ~50% of your HP per tick over 12 seconds
-    but at that point you'd have to include at least 2 ticks of Ysera's Gift and you would heal for 15% + 2*3% = 21%.
+    but at that point you'd have to include at least 2 ticks of Ysera's Gift
+    and you would heal for 15% + 2*3% = 21%.
     Whereas Guardian Aff would effectively only do 10% of 150% -> 15%.
 
 ###If you had chain on top of Wroughts it might be enough to push Guardian Affinity ahead OR if you were willing to sit in bear form for the 3 sec duration of Frenzied Regen to heal it back up.  
 
 ###At some point it just becomes a matter of whether you'd rather sacrifice:  
-    0 GCDs: Guardian Aff (>30% max hp per 5 sec) or Resto Aff (<30% max hp per 5 sec) and never leave Boomkin form  
+    0 GCDs: Guardian Aff (>30% max hp per 5 sec) or Resto Aff (<30% max hp per 5 sec)
     2 GCDs: Resto Aff + Swiftmend -> Boomkin  
     ~4 GCDs: Guardian Aff + Bear -> Take dmg -> Frenzied Regen. -> 3 Second FR Hot -> Boomkin  
 ####-Gebuz
