@@ -96,5 +96,5 @@ So with BotA, no SotF and 2 dots on all targets, 5 Targets for LS to beat SW. An
 ####-Gebuz
 
 ##10.  What about x Trinket?
-###![Here](https://cdn.discordapp.com/attachments/218100902270074881/218478569892872192/Trinket_sim_3.png)
-###A few of the trinkets are inaccurate due to the procs being changed via hotfixes and thus being hidden from datamining. The bottom few trinkets have yet to be implemented in SimC.  As of Aug 25th there are new SimC trinket values being released.  This will be updated when the sims are provided.
+###![Here](https://cdn.discordapp.com/attachments/169225100002852864/218755999392071681/Trinket_sim_3.png)
+### The bottom few trinkets have yet to be implemented in SimC. Keep in mind that this is single target sims, they might order completely different on multiple targets! The sim assumes all trinkets are ilvl 865 unless noted otherwise. Heirloom and Imp Generator are both 815 ilvl.
