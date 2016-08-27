@@ -39,7 +39,7 @@
     Cast Time = 2.083  
     = 265.72% DpET
 
-    Due to the fact that LS and SW do not have the same SP/APs generation you should consider: 
+    Due to the fact that LS and SW do not have the same SP/APs generation you should consider:
 
     DpET %    / AP generated  
 
