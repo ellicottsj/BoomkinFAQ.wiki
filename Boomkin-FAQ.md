@@ -95,7 +95,7 @@ That requires you to take more than 150% of your max HP in damage. You're obviou
 ####-Gebuz
 
 ##9. NON Empowered SW vs NON Empowered LS
-    LS cleaves for 48.6% SP.  
+    LS cleaves for 97.2% SP.  
     SW is 5/3 more AsP per LS, or 5/180 of a Starfall.  
     Starfall does 360% SP  
     Let's assume 30% mastery so that would be 13% SP.  
@@ -104,14 +104,12 @@ That requires you to take more than 150% of your max HP in damage. You're obviou
     We add another 7.8% from the primary target, and SW does 97.5% more SP to that as well
 
 
-###So per extra target LS gains ~49% SP, and SW gains 13+7.8=~21% but starts at 97.5+7.8=~105%
+###So per extra target LS gains ~97% SP, and SW gains 13+7.8=~21% but starts at 97.5+7.8=~105%
 
-    2 targets: LS: 49%, SW: 126%  
-    3 targets: LS: 98% SW: 147%  
-    4 targets: LS: 147% SW: 168%  
-    5 targets: LS: 196% SW: 189%  
+    2 targets: LS: 97%, SW: 126%  
+    3 targets: LS: 194% SW: 147%  
 
-So with BotA, no SotF and 2 dots on all targets, 5 Targets for LS to beat SW. And that is BEFORE considering priority target damage. 
+So with BotA, no SotF and 2 dots on all targets, 3 Targets for LS to beat SW. Keep in mind that the priority target damage is always higher when casting SW.
 ####-Gebuz
 
 ##10.  What about x Trinket?
