@@ -111,10 +111,11 @@ That requires you to take more than 150% of your max HP in damage. You're obviou
     2 targets: LS: 97%, SW: 126%  
     3 targets: LS: 194% SW: 147%
 
-for Fury of Elune, LS gains ~97% SP, and SW gains ~40% SP but starts at ~98%
+for Fury of Elune, LS gains ~97% SP, and SW gains ~40% SP but starts at ~138%
 
-    2 targets: LS: 97%, SW: 138%  
-    3 targets: LS: 194% SW: 178%   
+    2 targets: LS: 97%, SW: 178%  
+    3 targets: LS: 194% SW: 218%  
+    4 targets: LS: 291% SW: 258%
 
 So with BotA, no SotF and 2 dots on all targets, 3 Targets for LS to beat SW. Keep in mind that the priority target damage is always higher when casting SW.
 ####-Gebuz
