@@ -23,21 +23,37 @@
 
     Where targets=3 (1 main, 2 adds) and Emp% = 50% (any number you have); 20% haste  
 
-    No Empowerment LS = 270% + ( 270% * 0.18 * 2) = 270% + 48.6% + 48.6% = 367.2%  
+    No Empowerment LS = 270% + ( 270% * 0.35 * 2) = 270% + 94.5% + 94.5% = 459%  
     3Cast Time = 2.083  
-    = 176.3% DpET
+    = 220.35% DpET
 
     Empowered SW = 190% * 1.5 = 285%  
     Cast Time = 1.25  
     = 228% DpET  
 
-    5 target, no emp LS = 270 + (270% * 0.18 * 5) = 513%  
+    5 target, no emp LS = 270 + (270% * 0.35 * 4) = 648%  
     Cast Time = 2.083  
-    = 246.3% DpET  
+    = 311.09% DpET  
 
-    4 target, no emp ls = 270 + (270% * 0.18 * 4) = 464.4  
+    4 target, no emp ls = 270 + (270% * 0.35 * 3) = 553.5%  
     Cast Time = 2.083  
-    = 223% DpET  
+    = 265.72% DpET
+
+    Due to the fact that LS and SW do not have the same SP/APs generation you should consider:  
+
+    DpET %    / AP generated  
+
+    Empowered  SW  
+    228%      / 8  = 28.5% per 1 AsP generated  
+
+    4-target no emp LS  
+    265.72%   / 12 = 22.14% SP/APs  
+
+    5-target no emp LS  
+    311.09%   / 12 = 25.92% SP/APs  
+
+    6-target no emp LS  
+    356.45%   / 12 = 29.70% SP/APs  
 ####-Cyous
 
 ##4. How should I level my artifact?
