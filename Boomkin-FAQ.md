@@ -133,3 +133,6 @@ Of course!
 ##12. What relics should I use?
 ###![Here](https://cdn.discordapp.com/attachments/121880895211831302/218763159559864320/unknown.png)
 You can add up the values as needed. Keep in mind that this is for single target. Multi target comparison coming soon.
+
+##13. If i have [The Emerald Dreamcatcher](http://www.wowhead.com/item=137062/the-emerald-dreamcatcher) Legendary how much haste do i need to weave in builders between SS casts
+###! [Here](http://i.imgur.com/ZFvZNES.png)
