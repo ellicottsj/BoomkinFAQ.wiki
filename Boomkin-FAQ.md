@@ -117,7 +117,7 @@ for Fury of Elune, LS gains ~97% SP, and SW gains ~40% SP but starts at ~138%
     3 targets: LS: 194% SW: 218%  
     4 targets: LS: 291% SW: 258%
 
-So with BotA, no SotF and 2 dots on all targets, 3 Targets for LS to beat SW. Keep in mind that the priority target damage is always higher when casting SW.
+So with BotA, no SotF and 2 dots on all targets, 3 Targets for LS to beat SW when casting Starfall, and 4 targets when casting Fury of Elune. Keep in mind that the priority target damage is always higher when casting SW.
 ####-Gebuz
 
 ##10.  What about x Trinket?
