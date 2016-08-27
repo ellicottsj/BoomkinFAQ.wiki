@@ -103,11 +103,18 @@ That requires you to take more than 150% of your max HP in damage. You're obviou
     Assuming 70% empowerment bonus -  5/18080.7*50=7.8% SP. 
     We add another 7.8% from the primary target, and SW does 97.5% more SP to that as well
 
+    With FoE, you get 145% SP for 6 AsP, so 5/(3*6)*145 = 40.3% SP
 
-###So per extra target LS gains ~97% SP, and SW gains 13+7.8=~21% but starts at 97.5+7.8=~105%
+
+###So for Starfall, per extra target LS gains ~97% SP, and SW gains 13+7.8=~21% but starts at 97.5+7.8=~105%
 
     2 targets: LS: 97%, SW: 126%  
-    3 targets: LS: 194% SW: 147%  
+    3 targets: LS: 194% SW: 147%
+
+for Fury of Elune, LS gains ~97% SP, and SW gains ~40% SP but starts at ~98%
+
+    2 targets: LS: 97%, SW: 138%  
+    3 targets: LS: 194% SW: 178%   
 
 So with BotA, no SotF and 2 dots on all targets, 3 Targets for LS to beat SW. Keep in mind that the priority target damage is always higher when casting SW.
 ####-Gebuz
