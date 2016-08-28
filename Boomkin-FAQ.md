@@ -7,6 +7,7 @@
 ##[Cyous: Astral Power Pro Bar](http://www.mmo-champion.com/threads/1985395-WA2-Astral-Power-Pro-Bar-(Cyous))
 ##[Cyous: FlappyBird Game](https://wago.io/4k38vaEub)
 ##[Gebuz: Log Analysis Guide](https://docs.google.com/document/d/1p1I-0Hl_lB_XSI2LsiPUvsGk4JWFY7AX9n5BrOdGP6Y/edit#)
+##[Gebuz: Hardcore Raiding Guide](https://docs.google.com/document/d/1c6-_akHl_Cja-uwg20Gt8R0f12pcw4_qtVcT7LyZW4A/edit?usp=sharing)
 ##[Shantie: Balance Druid Mastery Snapshotting](http://wowtheorycrafting.com/threads/balance-druid-mastery-snapshotting.90/)
 ##[Current SIMC results](http://xanzara.com/Simulations/T19_Raid.html)
 
