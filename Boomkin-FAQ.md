@@ -4,7 +4,7 @@
 ####If you see anything that needs to be corrected or you would like to add something please PM Zenp, Kaarun, or Gebuz.
 
 ##[Please go and read Cyous's guide if you haven't already.](http://us.battle.net/forums/en/wow/topic/20745626938)
-##[Cyous: Astral Power Pro Bar](http://www.mmo-champion.com/threads/1985395-WA2-Astral-Power-Pro-Bar-(Cyous))
+##[Cyous: Astral Power Pro Bar](https://wago.io/N14XJo9FZ)
 ##[Cyous: FlappyBird Game](https://wago.io/4k38vaEub)
 ##[Gebuz: Log Analysis Guide](https://docs.google.com/document/d/1p1I-0Hl_lB_XSI2LsiPUvsGk4JWFY7AX9n5BrOdGP6Y/edit#)
 ##[Gebuz: Hardcore Raiding Guide](https://docs.google.com/document/d/1c6-_akHl_Cja-uwg20Gt8R0f12pcw4_qtVcT7LyZW4A/edit?usp=sharing)
