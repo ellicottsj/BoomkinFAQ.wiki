@@ -138,16 +138,8 @@ You can add up the values as needed. Keep in mind that this is for single target
 ##13. If I have [The Emerald Dreamcatcher](http://www.wowhead.com/item=137062/the-emerald-dreamcatcher) how much haste do I need to weave in builders between SS casts   
 ###![Here](http://i.imgur.com/ZFvZNES.png)
 
-##14.  Haste Weak Aura's for [The Emerald Dreamcatcher](http://www.wowhead.com/item=137062/the-emerald-dreamcatcher)
-###[Here](https://wago.io/4kPJZbqob)  
-ED: Haste < 19.4% (text)  
-ED: Haste < 33.3% (text)  
-ED: Haste < 41.7% (text)  
-ED: Haste < 50% (text)  
-ED: Haste > 61% (text)  
-Colors work out to be  
-Red = need more haste because less than 19.4%  
-Blue = LS w/ SL  
-Orange = 2x SW  
-Purple = Full Moon  
-Green = SW w/ SL and LS w/ SL.
+##14.  [The Emerald Dreamcatcher](http://www.wowhead.com/item=137062/the-emerald-dreamcatcher) Haste Tracker 
+###[Here](https://wago.io/N1KclHjo-)  
+This WA is designed to be used with the The Emerald Dreamcatcher legendary helm.  
+It will display the current spell haste percentage with icon to distinguish current threshold using table included in the screenshots. As your haste increases the value will change, and so will the color of the text.  
+This color will match the border for the table rows. The icon will match the current spell capable of being cast at the current moment in time based on the table. 
