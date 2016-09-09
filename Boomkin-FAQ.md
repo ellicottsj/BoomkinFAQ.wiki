@@ -142,4 +142,5 @@ You can add up the values as needed. Keep in mind that this is for single target
 ###[Here](https://wago.io/N1KclHjo-)  
 This WA is designed to be used with the The Emerald Dreamcatcher legendary helm.  
 It will display the current spell haste percentage with icon to distinguish current threshold using table included in the screenshots. As your haste increases the value will change, and so will the color of the text.  
-This color will match the border for the table rows. The icon will match the current spell capable of being cast at the current moment in time based on the table. 
+This color will match the border for the table rows. The icon will match the current spell capable of being cast at the current moment in time based on the table.
+![Preview](https://s3-us-west-2.amazonaws.com/ss1.wago.io/N1KclHjo-%2F1473401579430%2F687474703a2f2f692e696d6775722e636f6d2f5a46765a4e45532e706e67.png)
