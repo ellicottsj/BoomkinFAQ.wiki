@@ -128,7 +128,7 @@ So with BotA, no SotF, no NB and 2 dots on all targets, 3 Targets for LS to beat
 ##11. Do you have a Pawn import I can use?
 Of course!
 
-`Pawn string	( Pawn: v1: "Balance Druid": HasteRating=1, Intellect=0.86, CritRating=0.73, Versatility=0.71 MasteryRating=0.64 )`
+`Pawn string	( Pawn: v1: "Balance Druid": HasteRating=1, Intellect=0.86, CritRating=0.73, Versatility=0.71, MasteryRating=0.64 )`
 
 
 ##12. What relics should I use?
