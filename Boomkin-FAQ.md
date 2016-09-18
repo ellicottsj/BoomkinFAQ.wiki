@@ -122,8 +122,8 @@ So with BotA, no SotF, no NB and 2 dots on all targets, 3 Targets for LS to beat
 ####-Gebuz
 
 ##10.  What about x Trinket?
-###![Here](https://cdn.discordapp.com/attachments/169225100002852864/218755999392071681/Trinket_sim_3.png)
-### The bottom few trinkets have yet to be implemented in SimC. Keep in mind that this is single target sims, they might order completely different on multiple targets! The sim assumes all trinkets are ilvl 865 unless noted otherwise. Heirloom and Imp Generator are both 815 ilvl.
+###![Here](https://cdn.discordapp.com/attachments/169225100002852864/227072435541770240/Trinket_sim_1.png)
+### Bought of Corruption has not been implemented yet. Keep in mind that this is single target sims, they might order completely different on multiple targets! The sim assumes all trinkets are ilvl 865 unless noted otherwise. 
 
 ##11. Do you have a Pawn import I can use?
 Of course!
