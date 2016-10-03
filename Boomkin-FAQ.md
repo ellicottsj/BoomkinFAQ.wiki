@@ -136,7 +136,7 @@ Of course!
 You can add up the values as needed. Keep in mind that this is for single target. Multi target comparison coming soon.
 
 ##13. If I have [The Emerald Dreamcatcher](http://www.wowhead.com/item=137062/the-emerald-dreamcatcher) how much haste do I need to weave in builders between SS casts   
-###![Here](http://i.imgur.com/ZFvZNES.png)
+###![Here](http://i.imgur.com/lg9duSc.png)
 
 ##14.  [The Emerald Dreamcatcher](http://www.wowhead.com/item=137062/the-emerald-dreamcatcher) Haste Tracker 
 ###[Here](https://wago.io/N1KclHjo-)  
