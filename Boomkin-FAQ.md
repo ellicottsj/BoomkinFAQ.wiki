@@ -9,7 +9,7 @@
 ##[Gebuz: Log Analysis Guide](https://docs.google.com/document/d/1p1I-0Hl_lB_XSI2LsiPUvsGk4JWFY7AX9n5BrOdGP6Y/edit#)
 ##[Gebuz: Hardcore Raiding Guide](https://docs.google.com/document/d/1c6-_akHl_Cja-uwg20Gt8R0f12pcw4_qtVcT7LyZW4A/edit?usp=sharing)
 ##[Shantie: Balance Druid Mastery Snapshotting](http://wowtheorycrafting.com/threads/balance-druid-mastery-snapshotting.90/)
-##[Mastery-Snapshot weakaura 2 string(credit: Nagura)](http://pastebin.com/7vX1xgzc)
+##[Mastery-Snapshot weakaura 2 string (credit: Nagura)](http://pastebin.com/7vX1xgzc)
 ##[Current SIMC results](http://xanzara.com/Simulations/T19_Raid.html)
 
 ##1. At how many targets is it better to cast Starfall over Starsurge?
