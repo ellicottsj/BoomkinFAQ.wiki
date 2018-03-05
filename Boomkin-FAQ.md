@@ -1,4 +1,4 @@
-#Welcome to the BoomkinFAQ
+# Welcome to the BoomkinFAQ
 
 #We have a lot of questions asked in the discord channel and we've decided to aggregate a lot of those questions here.
 ####If you see anything that needs to be corrected or you would like to add something please PM Zenp, Kaarun, or Gebuz.
